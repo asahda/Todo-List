@@ -1,33 +1,53 @@
 # Todo List
 
-
-## 项目介绍
-
-一个简单的网页待办事项管理工具。
+一个基于 HTML + CSS + JavaScript 开发的待办事项管理网页。
 
 
-## 技术
+## 在线访问
 
-HTML
-
-CSS
-
-JavaScript
+https://asahda.github.io/Todo-List/
 
 
-## 功能
+## 项目截图
+
+
+![项目首页](screenshots/home.png)
+
+
+
+## 功能介绍
 
 - 添加任务
 - 删除任务
 - 完成任务
-- 本地保存
+- 本地数据保存
 
 
-## 运行
+## 技术栈
 
-直接打开index.html即可
+HTML5
+
+CSS3
+
+JavaScript
+
+LocalStorage
+
+
+## 项目结构
+Todo-List
+
+├── index.html
+
+├── style.css
+
+├── script.js
+
+└── screenshots
+
+└── home.png
 
 
 ## 作者
 
-你的名字
+asahda
